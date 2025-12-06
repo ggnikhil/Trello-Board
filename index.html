@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <link rel="stylesheet" href="./trello.css">
+    <title>Trello Board</title>
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="nav1">
+                <img src="./images/logo.png" alt="logo">
+                <h1 class="tellotext">Trello</h1>
+            </div>
+
+            <div class="nav2">
+                <button class="deletebutton">Add Tasks +</button>
+            </div>
+        </nav>
+
+        <section>
+            <div class="box" id="todo">
+                <div class="top head">
+                    <h3 style="color: #e75b49;">to-do</h3>
+                    <h3 class="count">count</h3>
+                </div>
+            </div>
+
+            <div class="box" id="progress">
+                <div class="top2 head">
+                    <h3 style="color: #CF9909;">progress</h3>
+                    <h3 class="count">count</h3>
+                </div>
+            </div>
+
+            <div class="box" id="done">
+                <div class="top3 head">
+                    <h3 style="color: #5AAE00;">done</h3>
+                    <h3 class="count">count</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="addtaskbutton">
+        <div class="bg"></div>
+
+        <div class="center-box">
+            <input type="text" class="title-input" placeholder="Task title">
+            <textarea class="desc-input" placeholder="Task discription"></textarea>
+            
+            <div class="buttonbox">
+                <button class="cancelbutton">Cancel</button>
+                <button class="addbutton">Add Task</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./trello.js"></script>
+</body>
+</html>
